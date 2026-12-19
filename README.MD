@@ -13,7 +13,7 @@
 
 ## Установка (Windows)
 
-Скачайте последний релиз **v0.2.1** со страницы [Releases](https://github.com/<ВАШ_НИК>/wifi-drop/releases).
+Скачайте последний релиз **v0.2.1** со страницы [Releases](https://github.com/SergeiMe-dotcom/wifi-drop/releases).
 
 1. Запустите установщик из релиза.
 2. Программа установится в:
@@ -25,7 +25,7 @@
 
 ## Установка на Android
 
-1. Скачайте `.apk` файл из [Releases](https://github.com/<ВАШ_НИК>/wifi-drop/releases).
+1. Скачайте `.apk` файл из [Releases](https://github.com/SergeiMe-dotcom/wifi-drop/releases).
 2. Установите его на смартфон (может потребоваться разрешить установку из неизвестных источников).
 3. Подключите телефон и ПК к одной сети Wi-Fi.
 
