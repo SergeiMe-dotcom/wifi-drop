@@ -1,0 +1,3 @@
+7c6318d67cec6a7e1e2a23f0c35b317c375c575d606d344fd96fb7873ea19999  wifi-drop-gui-windows-x86_64.exe
+d7bfc7fdd63855d24ee80bacc682342065a9371172b494cc3aa93ceb2545f289  wifi-drop-windows-x86_64.exe
+e0ce2dde06a9f4bfc456e8c624976d88bddd44f98e5041e76afc02eff4836f1f  wifi-windows-x86_64.exe
