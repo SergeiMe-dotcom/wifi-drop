@@ -1,2 +1,0 @@
-wifi-drop v0.2.4
-release ready
