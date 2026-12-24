@@ -1,4 +1,3 @@
-# wifi-drop
 
 <p align="center">
   <img src="assets/1797705859965.jpg" alt="wifi-drop logo" width="120" />
